@@ -3,3 +3,4 @@
 * add --task
 * add --list-cmd
 * add --list-task
+* support metadata set (and get and list)
