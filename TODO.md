@@ -1,4 +1,5 @@
 * bug with folder . => remove everything
+* add keep source in task
 
 -----
 
