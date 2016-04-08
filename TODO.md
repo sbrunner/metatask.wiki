@@ -1,4 +1,3 @@
-* add --task
 * support metadata set
 
 * Add a command for a GUI in Dolphin or in Nautilus (with --task, --cmds) (combo, progressbar)
