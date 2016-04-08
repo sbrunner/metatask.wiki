@@ -1,4 +1,7 @@
 * support metadata set
+* support merge
+
+----
 
 * Add a command for a GUI in Dolphin or in Nautilus (with --task, --cmds) (combo, progressbar)
   * command to generate the desktop file
