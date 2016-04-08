@@ -1,5 +1,6 @@
-* Support move (directory rename)
-* Add a command for a GUI in Dolphin or in Nautilus (with --task, --cmds) (combo, progressbar)
-* add --chain
-* add --list-chain
+* add --task
 * support metadata set
+
+* Add a command for a GUI in Dolphin or in Nautilus (with --task, --cmds) (combo, progressbar)
+  * command to generate the desktop file
+    --generate-desktop --no-kde --no-gnome --no-cron
